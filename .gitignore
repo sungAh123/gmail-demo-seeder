@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Google OAuth credentials
+credentials.json
+token.json
+
+# Environment
+.env
+.DS_Store
