@@ -60,7 +60,7 @@ def insert_email(service, data):
     message = EmailMessage()
     message["To"] = ACCOUNT
     message["From"] = f"{sender} <{sender_email}>"
-    message["Subject"] = f"[DEMO] {subject}"
+    message["Subject"] = subject
 
     sent_date = datetime.now(KST) - timedelta(
         days=days_ago,
