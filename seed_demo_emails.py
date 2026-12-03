@@ -60,7 +60,7 @@ def insert_email(service, data):
     message = EmailMessage()
     message["To"] = ACCOUNT
     message["From"] = f"{sender} <{sender_email}>"
-    message["Subject"] = f"[DEMO] {subject}"
+    message["Subject"] = subject
 
     sent_date = datetime.now(KST) - timedelta(
         days=days_ago,
@@ -92,7 +92,7 @@ def main():
     for data in EMAILS:
         insert_email(service, data)
 
-    print(f"\\n총 {len(EMAILS)}개 이메일 생성 완료")
+    print(f"\n총 {len(EMAILS)}개 이메일 생성 완료")
 
 
 if __name__ == "__main__":
