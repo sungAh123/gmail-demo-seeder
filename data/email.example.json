@@ -1,0 +1,9 @@
+[
+  {
+    "sender": "보내는 사람",
+    "sender_email": "sender@example.com",
+    "subject": "이메일 제목",
+    "body": "이메일 본문",
+    "days_ago": 1   
+  }
+]
